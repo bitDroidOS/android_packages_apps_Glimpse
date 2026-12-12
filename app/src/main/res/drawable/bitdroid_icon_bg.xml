@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 bitDroid
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- bitDroid: natural colorful icon background -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FFBFE3FF" />
+</shape>

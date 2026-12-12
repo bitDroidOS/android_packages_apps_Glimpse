@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 bitDroid
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- bitDroid: natural colorful icon, each app in its own colors -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillType="evenOdd" android:fillColor="#FFFFC93C" android:pathData="M59.00,40.00 a7.00,7.00 0 1,0 14.00,0 a7.00,7.00 0 1,0 -14.00,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FF2FA36B" android:pathData="M24,74 L44,48 L58,66 L64,58 L84,74 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FF1E7A4F" android:pathData="M24,74 L44,48 L52,58 L44,74 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FF7BD389" android:pathData="M24,84 C38,70 70,70 84,84 Z" />
+</vector>
